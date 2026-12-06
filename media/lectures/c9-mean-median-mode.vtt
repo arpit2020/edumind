@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:00.571
+Hello!
+
+00:00:00.571 --> 00:00:04.758
+In statistics we use three kinds of average.
+
+00:00:04.758 --> 00:00:08.089
+The mean, the median, and the mode.
+
+00:00:08.089 --> 00:00:11.420
+Let's see each one with an example.
+
+00:00:12.120 --> 00:00:15.224
+Take the data 2, 3, 3, 5 and 7.
+
+00:00:15.224 --> 00:00:20.432
+The mean is the sum divided by the number of values.
+
+00:00:20.432 --> 00:00:26.040
+The sum is 20, and there are 5 values, so the mean is 4.
+
+00:00:26.740 --> 00:00:31.389
+For the median, first arrange the data in order.
+
+00:00:31.389 --> 00:00:38.750
+With an odd number of values, the median is the middle one, which here is 3.
+
+00:00:38.750 --> 00:00:45.820
+With an even number of values, take the average of the two middle values.
+
+00:00:45.820 --> 00:00:52.600
+For 1, 3, 4, 6, 8, 9, the median is 4 plus 6 divided by 2, which is 5.
+
+00:00:53.300 --> 00:00:57.801
+The mode is the value that appears most often.
+
+00:00:57.801 --> 00:01:03.868
+In 2, 3, 3, 5, 7, the value 3 appears twice, so the mode is 3.
+
+00:01:03.868 --> 00:01:11.990
+A data set can have more than one mode, or none at all if every value appears once.
+
+00:01:12.690 --> 00:01:14.346
+Now try this.
+
+00:01:14.346 --> 00:01:18.296
+The marks are 6, 9, 4, 9 and 7.
+
+00:01:18.296 --> 00:01:22.245
+Find the mean, median and mode.
+
+00:01:22.245 --> 00:01:24.283
+Pause the video.
+
+00:01:24.283 --> 00:01:31.036
+The answers: the mean is 35 divided by 5, which is 7.
+
+00:01:31.036 --> 00:01:38.043
+In order the data is 4, 6, 7, 9, 9, so the median is 7.
+
+00:01:38.043 --> 00:01:40.336
+And the mode is 9.
+
+00:01:40.336 --> 00:01:41.610
+Well done!
